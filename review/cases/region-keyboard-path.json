@@ -1,0 +1,8 @@
+{
+  "topic": "Region",
+  "setup": "Local prediction demo with synthetic property records and a fixed model fixture",
+  "exercise": "Switch from Navi Mumbai to BMC",
+  "expect": "Available localities belong to the new region",
+  "variant": "Keyboard path",
+  "verify": "Use only Tab, Shift+Tab and activation keys. Verify visible focus and a route back to the starting control."
+}
