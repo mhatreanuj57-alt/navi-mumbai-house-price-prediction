@@ -1,0 +1,8 @@
+{
+  "topic": "Region",
+  "setup": "Local prediction demo with synthetic property records and a fixed model fixture",
+  "exercise": "Switch from Navi Mumbai to BMC",
+  "expect": "Available localities belong to the new region",
+  "variant": "Compact layout",
+  "verify": "At 360 CSS pixels, check that every required action remains reachable without overlapping labels."
+}
