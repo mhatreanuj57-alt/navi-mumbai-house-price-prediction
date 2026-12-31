@@ -17,3 +17,9 @@ Inspect the labels and encoded values together. Log any unintended collapse into
 Compare the locality in a failed request against the region-specific training data and deployed model inputs.
 
 If only newly added localities fail, compare training and deployment revisions before modifying the UI.
+
+## Check impossible area values
+
+Try zero and negative areas in a local validation test.
+
+Require a clear validation failure without an infinite unit rate or a previous successful estimate.
