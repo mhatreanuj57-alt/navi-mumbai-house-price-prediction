@@ -11,3 +11,9 @@ Use the carpet figure for comparison. Mixing the two changes both model input an
 Select 1RK and then 1BHK for the same supported locality.
 
 Inspect the labels and encoded values together. Log any unintended collapse into one configuration.
+
+## Identify stale training artifacts
+
+Compare the locality in a failed request against the region-specific training data and deployed model inputs.
+
+If only newly added localities fail, compare training and deployment revisions before modifying the UI.
