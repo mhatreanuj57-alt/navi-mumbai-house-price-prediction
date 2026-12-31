@@ -17,3 +17,9 @@ Verify the locality belongs to the new list before predicting. Reject a carried-
 Divide a displayed total in rupees by the submitted carpet area.
 
 Compare with the per-square-foot rate after allowing for displayed rounding. Convert lakhs before dividing.
+
+## Compare condition inputs
+
+Submit the same flat as new and resale with other fields fixed.
+
+Verify each request carries the intended condition. Equal rounded estimates alone do not prove a mapping error.
