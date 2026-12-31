@@ -23,3 +23,9 @@ Compare with the per-square-foot rate after allowing for displayed rounding. Con
 Submit the same flat as new and resale with other fields fixed.
 
 Verify each request carries the intended condition. Equal rounded estimates alone do not prove a mapping error.
+
+## Reproduce an estimate
+
+Repeat the original inputs after changing regions twice.
+
+Compare raw predictions using the same model revision. Record whether differences arise before or after formatting.
