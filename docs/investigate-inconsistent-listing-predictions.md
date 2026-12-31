@@ -23,3 +23,9 @@ If only newly added localities fail, compare training and deployment revisions b
 Try zero and negative areas in a local validation test.
 
 Require a clear validation failure without an infinite unit rate or a previous successful estimate.
+
+## Trace display rounding
+
+Pick an estimate near a lakh-to-crore display boundary and record its unformatted value.
+
+Check that the displayed magnitude changes consistently with the unit label. Keep the original rupees in any report.
