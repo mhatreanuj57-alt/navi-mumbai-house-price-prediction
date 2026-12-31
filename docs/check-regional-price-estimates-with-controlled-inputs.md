@@ -1,0 +1,7 @@
+# Check regional price estimates with controlled inputs
+
+## Compare localities within a region
+
+Use a 720 sq ft resale 2BHK. Change only the locality between two supported Navi Mumbai entries.
+
+Record both estimates with locality labels. A stale result keeps the previous address after submission.
