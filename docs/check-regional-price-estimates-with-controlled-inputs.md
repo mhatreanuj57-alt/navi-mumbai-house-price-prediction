@@ -5,3 +5,9 @@
 Use a 720 sq ft resale 2BHK. Change only the locality between two supported Navi Mumbai entries.
 
 Record both estimates with locality labels. A stale result keeps the previous address after submission.
+
+## Check region transitions
+
+Select a Navi Mumbai locality, then switch to Mumbai / BMC.
+
+Verify the locality belongs to the new list before predicting. Reject a carried-over selection.
