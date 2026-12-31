@@ -11,3 +11,9 @@ Record both estimates with locality labels. A stale result keeps the previous ad
 Select a Navi Mumbai locality, then switch to Mumbai / BMC.
 
 Verify the locality belongs to the new list before predicting. Reject a carried-over selection.
+
+## Check the unit rate
+
+Divide a displayed total in rupees by the submitted carpet area.
+
+Compare with the per-square-foot rate after allowing for displayed rounding. Convert lakhs before dividing.
